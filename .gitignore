@@ -1,0 +1,8 @@
+# Backups created by the installer in SignalRGB's folder (not part of the repo)
+*.orig-backup
+
+# Local recon / debug artifacts
+device_full.json
+*.log
+__pycache__/
+*.pyc
